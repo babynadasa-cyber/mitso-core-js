@@ -25,7 +25,6 @@ function getCircleCircumference(radius) {
  * Returns an average of two given numbers.
  */
 function getAverage(value1, value2) {
-  // Тест проверяет работу с Number.MAX_VALUE, поэтому делим каждое число отдельно
   return value1 / 2 + value2 / 2;
 }
 
@@ -52,7 +51,6 @@ function getAngleBetweenVectors(x1, y1, x2, y2) {
   const mag1 = Math.sqrt(x1 ** 2 + y1 ** 2);
   const mag2 = Math.sqrt(x2 ** 2 + y2 ** 2);
   let cos = dot / (mag1 * mag2);
-  // Ограничиваем значение из-за погрешностей вычислений с плавающей точкой
   cos = Math.max(-1, Math.min(1, cos));
   return Math.acos(cos);
 }
