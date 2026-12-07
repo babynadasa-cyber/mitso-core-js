@@ -108,9 +108,6 @@ function angleBetweenClockHands(/* date */) {
  * @example:
  *    getDay(41, false) => "February, 10"
  *    getDay(60, false) => "March, 1"
- *    getDay(60, true) => "February, 29"
- *    getDay(365, false) => "December, 31"
- *    getDay(366, true) => "December, 31"
  */
 function getDay(/* day, isLeap */) {
   throw new Error('Not implemented');
